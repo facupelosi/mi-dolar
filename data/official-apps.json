@@ -5,7 +5,7 @@
       "id": "nx",
       "url": "https://www.naranjax.com/cuenta-remunerada",
       "kind": "account",
-      "checkedAt": "2026-12-04T07:54:14.351780+00:00",
+      "checkedAt": "2026-12-04T20:48:18.992011+00:00",
       "status": "verified",
       "annualRate": 0.2,
       "cap": 1000000,
@@ -14,13 +14,13 @@
       "validUntil": null,
       "rates": null,
       "note": "Requiere activar la remuneración y mantener el saldo hasta el cierre. La página no informa la fecha original de la tasa.",
-      "sha256": "93cbabb9f646dcc86512605a93323ef5b976a4c8e56f5940546bc30e54a67613"
+      "sha256": "ca8bc0159aaf6400860f379b168efcd5318b7eab95323f8e830cca1cdab1db4b"
     },
     {
       "id": "uala",
       "url": "https://www.uala.com.ar/inversiones/cuenta-remunerada",
       "kind": "account",
-      "checkedAt": "2026-12-04T07:54:14.352343+00:00",
+      "checkedAt": "2026-12-04T20:48:18.992635+00:00",
       "status": "verified",
       "annualRate": 0.19,
       "cap": 1000000,
@@ -33,13 +33,13 @@
         "uala-plus2": 0.24
       },
       "note": "Base sin consumos; Plus sólo si ya está activa. Tasas variables. La vigencia publicada no garantiza mantener la tasa durante todo el plazo simulado.",
-      "sha256": "0ad787dc82534c1026818dc4096339e959745eece7c92f2aec344fd75ac2b386"
+      "sha256": "72fb4cf15245e0de7be2f02ded6cd822e12a78cd3cb692fbb54c842675fa0c63"
     },
     {
       "id": "mercado-pago",
       "url": "https://www.mercadopago.com.ar/cuenta",
       "kind": "indicative",
-      "checkedAt": "2026-12-04T07:54:14.352788+00:00",
+      "checkedAt": "2026-12-04T20:48:18.993147+00:00",
       "status": "verified",
       "annualRate": 0.18899999999999997,
       "cap": null,
@@ -48,13 +48,13 @@
       "validUntil": null,
       "rates": null,
       "note": "Porcentaje anual indicativo publicado por Mercado Pago. Sin fecha original ni tope explícito en esta página. No es una tasa garantizada ni una oferta autenticada.",
-      "sha256": "5cdf9ceeb95106e9c0105fbc45e058521e85f7c19997a8f6335ab3c9ea98171e"
+      "sha256": "4f30814bec0bc06cbda3daad589586135b8f24c84a158b066b71f60f6cf55748"
     },
     {
       "id": "brubank",
       "url": "https://help.brubank.com/es/articles/10508364-tasas-de-interes-vigentes",
       "kind": "dated-reference",
-      "checkedAt": "2026-12-04T07:54:14.353196+00:00",
+      "checkedAt": "2026-12-04T20:48:18.993564+00:00",
       "status": "verified",
       "annualRate": 0.19,
       "cap": 1000000,
@@ -63,14 +63,14 @@
       "validUntil": null,
       "rates": null,
       "note": "Cuenta Max, cartera general. Tarifario al 2026-09-09: no confirma tasa vigente hoy. El producto requiere activación y elegibilidad. Los rendimientos del fin de semana se acreditan adelantados el viernes según la FAQ oficial.",
-      "sha256": "cc60e437db1dcbe24d01123758a32c169204f7dd8402a467de63c6e381bdb52f",
+      "sha256": "d0794ec6cc46d4fddb5b40e9590033ef8023a3cf56b2e810d7d98b4d667f047d",
       "extraUrl": "https://help.brubank.com/es/articles/9926124-que-es-cuenta-max"
     },
     {
       "id": "personal-pay",
       "url": "https://www.personal.com.ar/pay/blog/inversiones/calcular-rendimiento",
       "kind": "fund-method",
-      "checkedAt": "2026-12-04T07:54:14.353549+00:00",
+      "checkedAt": "2026-12-04T20:48:18.994164+00:00",
       "status": "unavailable",
       "annualRate": null,
       "cap": null,
@@ -85,7 +85,7 @@
       "id": "prex",
       "url": "https://www.prexcard.com.ar/centro-de-ayuda/mis-rendimientos/cuenta-remunerada-en-pesos/como-se-calcula-la-tasa-de-rendimiento",
       "kind": "fund-method",
-      "checkedAt": "2026-12-04T07:54:14.354402+00:00",
+      "checkedAt": "2026-12-04T20:48:18.998258+00:00",
       "status": "verified",
       "annualRate": null,
       "cap": null,
@@ -94,7 +94,7 @@
       "validUntil": null,
       "rates": null,
       "note": "La TNA de la app se basa en los últimos 7 días del fondo. El escenario mensual del fondo mostrado por el comparador usa otro período; no se presenta como TNA actual de Prex.",
-      "sha256": "ff6e432e86f34bf48e05667d1ebef8dcccd58d5b3e6ebfdd3e49e6924601d690",
+      "sha256": "625ab29d03e0f3884d30a982a411126062a6781bc1276dc4a34c919b0ad446a5",
       "fundDate": "2026-12-03",
       "fundPeriodDays": 30,
       "fundPeriodReturn": 1.67,
@@ -105,7 +105,7 @@
       "id": "claro-pay",
       "url": "https://claropay.com.ar/p/claropay/faqs.html",
       "kind": "fund-method",
-      "checkedAt": "2026-12-04T07:54:14.361394+00:00",
+      "checkedAt": "2026-12-04T20:48:19.001140+00:00",
       "status": "verified",
       "annualRate": null,
       "cap": null,
@@ -114,7 +114,7 @@
       "validUntil": null,
       "rates": null,
       "note": "Claro Pay identifica SBS Ahorro Pesos. Los honorarios se deducen del fondo; no se restan dos veces. La web consultada no publica un porcentaje numérico vigente de la app. La clase debe confirmarse.",
-      "sha256": "165e7df811c3f617a436dd14de659fe34fb9b29215efe9dcd88f4b58fe5153f7"
+      "sha256": "b3e8f20e365ce19c8f694210c8b3a680c4dc3b5d3bf855aa2457a71e3ee6031a"
     }
   ]
 }

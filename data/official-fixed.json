@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:00:48.143969+00:00",
+  "generatedAt": "2026-12-12T09:31:04.884115+00:00",
   "products": [
     {
       "id": "official-nacion",
       "name": "Banco Nación",
       "effectiveFrom": "2026-11-18",
       "publicationDate": "2026-11-18",
-      "checkedAt": "2026-12-11T15:00:48.143969+00:00",
+      "checkedAt": "2026-12-12T09:31:04.884115+00:00",
       "minimum": 500,
       "channel": "Canal electrónico · personas humanas",
       "conditions": "Mínimo según la tabla oficial del canal electrónico. Para clientes, personas humanas, sector privado; no aplica a sucursales, empresas ni UVA.",
@@ -51,64 +51,14 @@
           "montoMaximo": null
         }
       ]
-    },
-    {
-      "id": "official-provincia",
-      "name": "Banco Provincia",
-      "effectiveFrom": "2026-09-04",
-      "publicationDate": null,
-      "checkedAt": "2026-12-11T15:00:48.143969+00:00",
-      "minimum": null,
-      "channel": "BIP / TAS · personas humanas",
-      "conditions": "El tarifario considera la cartera total de plazos fijos en pesos no ajustables. En cotitularidad, distribuye los certificados proporcionalmente. Mínimo y elegibilidad a confirmar en BIP; no aplica a ATM ni empresas.",
-      "url": "https://www.bancoprovincia.com.ar/content/docs/Plazos_fijos_tasas_vigentes.pdf",
-      "landing": "https://www.bancoprovincia.com.ar/content/docs/Plazos_fijos_tasas_vigentes.pdf",
-      "sha256": "1cd35d0db8072e5a27d225b81c0ddb72b84ed7d0ccbccf896f472e0388d2de0c",
-      "tiers": [
-        {
-          "plazoMinDias": 30,
-          "plazoMaxDias": 44,
-          "tna": 0.21,
-          "montoMinimo": null,
-          "montoMaximo": null
-        },
-        {
-          "plazoMinDias": 45,
-          "plazoMaxDias": 59,
-          "tna": 0.21,
-          "montoMinimo": null,
-          "montoMaximo": null
-        },
-        {
-          "plazoMinDias": 60,
-          "plazoMaxDias": 89,
-          "tna": 0.2175,
-          "montoMinimo": null,
-          "montoMaximo": null
-        },
-        {
-          "plazoMinDias": 90,
-          "plazoMaxDias": 119,
-          "tna": 0.22,
-          "montoMinimo": null,
-          "montoMaximo": null
-        },
-        {
-          "plazoMinDias": 120,
-          "plazoMaxDias": 179,
-          "tna": 0.225,
-          "montoMinimo": null,
-          "montoMaximo": null
-        },
-        {
-          "plazoMinDias": 180,
-          "plazoMaxDias": 364,
-          "tna": 0.23,
-          "montoMinimo": null,
-          "montoMaximo": null
-        }
-      ]
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "id": "provincia",
+      "name": "Banco Provincia",
+      "message": "No se pudo verificar el documento oficial; fuera de comparación vigente.",
+      "detail": "URLError"
+    }
+  ]
 }
